@@ -1,0 +1,14 @@
+# Local secrets (Google client id / secret) - never commit
+ESD_Final_Project/src/main/resources/application-local.properties
+client_secret_*.json
+
+# IDE settings
+.idea/
+.vscode/
+
+# build output / dependencies
+ESD_Final_Project/target/
+ESD_Frontend/placement_frontend/node_modules/
+ESD_Frontend/placement_frontend/dist/
+
+.DS_Store
