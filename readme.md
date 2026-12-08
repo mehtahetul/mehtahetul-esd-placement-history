@@ -23,7 +23,6 @@ Built as the mini project for *Enterprise Software Development* (use case 8.7).
 | Frontend | React 19, Vite 7, React Router 7, Axios |
 | Backend | Java 17+, Spring Boot 3.5 (Web, Data JPA, Validation, Security, OAuth2 Client), JJWT |
 | Database | MySQL 8, Spring Data JPA / Hibernate |
-| Tests | JUnit 5, Spring MockMvc, H2 (in-memory, loads the real SQL scripts) |
 | Build | Maven Wrapper, npm |
 
 ## Architecture
@@ -146,15 +145,6 @@ Open **http://localhost:3000** and sign in with Google. The ports are fixed beca
 The seeded employees can also sign in with e-mail and password; the password is noted in the comment above the employees
 in `database/insert_placement_history.sql`. Employee 3 belongs to the Accounts department, so its login is refused (403), which
 demonstrates the Outreach-only rule.
-
-### Run the tests
-
-```bash
-cd ESD_Final_Project
-./mvnw test                     # Windows: .\mvnw.cmd test
-```
-
-40 API tests run against an in-memory H2 database loaded with the real scripts from `database/`, so no MySQL is needed.
 
 ---
 

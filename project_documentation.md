@@ -156,16 +156,5 @@ Because the role is read from the DB on every request, an Admin's role change or
 | Change **ports / URLs** | Backend `server.port` and `app.frontend-url` in `application.properties`; frontend `vite.config.js` (port) and `VITE_API_URL` (`.env`); Google Console redirect URI. |
 | Change **DB credentials** | `spring.datasource.*` in `application.properties`. |
 | Change **token lifetime / secret** | `app.jwt.expiration-ms`, `app.jwt.secret` in `application.properties`. |
-| Change the **sample data** | `database/insert_placement_history.sql`, then re-run the 3 scripts (the API tests also use it, so run `mvnw test`). |
+| Change the **sample data** | `database/insert_placement_history.sql`, then re-run the 3 scripts. |
 | Change **look & feel** | `src/index.css`. |
-
----
-
-## 6. Tests
-
-`ESD_Final_Project/src/test/java/com/hetul/esd_final_project/PlacementHistoryApiTest.java`: 40 end-to-end API tests
-(MockMvc → controller → service → repository → H2 in MySQL mode loaded with the real `database/*.sql` scripts):
-login (success, 400, 401, 403), security (401 no/bad token, 403 USER on admin API, 404 unknown URL),
-every filter, invalid filters (400/404), organisation details (current alumni only, empty states, 404),
-and admin employee management (create, 409 duplicate, 400 validation, 404 department, role change takes effect immediately,
-cannot delete or demote yourself, deleted user loses access).
