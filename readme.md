@@ -56,6 +56,7 @@ Spring Boot API (port 9191)
 ├── ESD_Frontend/placement_frontend/ React frontend (pages, components, api/ clients)
 ├── database/                        create_, alter_ and insert_ SQL scripts
 ├── Database_Design_Placement_History.pdf   class diagram, OR mapping, scripts
+├── Project_Report_Placement_History.pdf    final project report
 └── project_documentation.md         code walkthrough, demo flow, where to change what
 ```
 
