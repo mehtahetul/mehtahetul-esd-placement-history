@@ -106,7 +106,7 @@ Because the role is read from the DB on every request, an Admin's role change or
 ## 4. Demo script for the viva
 
 **A. Normal flow (Normal User)**
-1. Log in with the **User Gmail** (or `outreach.user@example.com` / `MT2026036`). The badge shows **USER**, and there is no *Manage Employees* link.
+1. Log in with the **User Gmail** (`hets0017@gmail.com`, or password login with the same e-mail / `MT2026036`). The badge shows **USER**, and there is no *Manage Employees* link.
 2. Placement History shows all 30 students, placed and unplaced, with summary cards.
 3. Filter **Graduation year = 2025** and **Status = Unplaced** → 2 students. Clear filters.
 4. Filter **Domain = M.Tech CSE (2021-2023)**, then search `verma`.

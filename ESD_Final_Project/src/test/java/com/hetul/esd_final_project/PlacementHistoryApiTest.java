@@ -28,8 +28,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @Transactional
 class PlacementHistoryApiTest {
 
-    private static final String ADMIN = "admin@example.com";
-    private static final String OUTREACH_USER = "outreach.user@example.com";
+    private static final String ADMIN = "hetulmehta20@gmail.com";
+    private static final String OUTREACH_USER = "hets0017@gmail.com";
     private static final String PASSWORD = "MT2026036";
 
     @Autowired
@@ -106,7 +106,7 @@ class PlacementHistoryApiTest {
         void meReturnsCurrentUser() throws Exception {
             mvc.perform(get("/api/v1/auth/me").header("Authorization", bearer(OUTREACH_USER)))
                     .andExpect(status().isOk())
-                    .andExpect(jsonPath("$.name").value("Priya Nair"));
+                    .andExpect(jsonPath("$.name").value("Hetul Mehta"));
         }
     }
 
@@ -349,7 +349,7 @@ class PlacementHistoryApiTest {
             String outreachToken = bearer(OUTREACH_USER);
             mvc.perform(put("/api/v1/admin/employees/2").header("Authorization", bearer(ADMIN))
                             .contentType(MediaType.APPLICATION_JSON)
-                            .content("{\"firstName\":\"Priya\",\"lastName\":\"Nair\",\"email\":\"" + OUTREACH_USER
+                            .content("{\"firstName\":\"Hetul\",\"lastName\":\"Mehta\",\"email\":\"" + OUTREACH_USER
                                     + "\",\"title\":\"Placement Officer\",\"departmentId\":1,\"role\":\"ADMIN\"}"))
                     .andExpect(status().isOk())
                     .andExpect(jsonPath("$.role").value("ADMIN"))

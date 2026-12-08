@@ -28,7 +28,7 @@ ALTER TABLE placement ADD COLUMN ctc DECIMAL(6,2);
 -- Part B : foreign keys
 -- ---------------------------------------------------------------------
 
--- Employees  * ---- 1  Departments
+-- Employees  * ---- 0..1  Departments
 ALTER TABLE employees
     ADD CONSTRAINT fk_employees_department
     FOREIGN KEY (department) REFERENCES departments (department_id)

@@ -20,7 +20,7 @@ Ports: **backend http://localhost:9191**, **frontend http://localhost:3000** (bo
 
 | Tool | Version | Windows | Mac |
 |---|---|---|---|
-| **Java JDK** | 17 or newer | Already installed on this laptop (Java 26). Otherwise install *Temurin 21 LTS* (`.msi`) from https://adoptium.net | Install *Temurin 21 LTS* (`.pkg`) from https://adoptium.net, **or** `brew install --cask temurin@21` |
+| **Java JDK** | 17 or newer | Install *Temurin 21 LTS* (`.msi`) from https://adoptium.net | Install *Temurin 21 LTS* (`.pkg`) from https://adoptium.net, **or** `brew install --cask temurin@21` |
 | **Node.js** | 22 LTS or newer | Install the *LTS* `.msi` from https://nodejs.org | Install the *LTS* `.pkg` from https://nodejs.org, **or** `brew install node@22` |
 | **MySQL Server** | 8.x | See 1.1 | See 1.2 |
 | Maven | — | Not needed (the project includes the Maven wrapper `mvnw`) | Not needed |
@@ -116,7 +116,8 @@ You need **two different Google accounts**: one will be the **Admin**, the other
    ```
    `application.properties` imports this file automatically. Alternatively set the environment variables
    `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` before starting the backend.
-6. Register your two Google accounts as employees, either by editing the e-mails in
+6. The seed data already registers the two demo Google accounts (`hetulmehta20@gmail.com` = Admin,
+   `hets0017@gmail.com` = Normal User). To use **your own** Google accounts instead, edit the e-mails in
    `database/insert_placement_history.sql` before running it, or afterwards in MySQL:
    ```sql
    USE placement_history;
@@ -161,8 +162,8 @@ Open **http://localhost:3000**.
 
 | Who | Google login | Email + password login | Role | Can do |
 |---|---|---|---|---|
-| Admin | your Admin Gmail (after step 3.6) | `admin@example.com` / `MT2026036` | ADMIN | Placement history + **Manage Employees** |
-| Normal user | your User Gmail (after step 3.6) | `outreach.user@example.com` / `MT2026036` | USER | Placement history only |
+| Admin | `hetulmehta20@gmail.com` (or yours, step 3.6) | `hetulmehta20@gmail.com` / `MT2026036` | ADMIN | Placement history + **Manage Employees** |
+| Normal user | `hets0017@gmail.com` (or yours, step 3.6) | `hets0017@gmail.com` / `MT2026036` | USER | Placement history only |
 | Not Outreach | — | `accounts.user@example.com` / `MT2026036` | USER (Accounts dept) | **Refused (403)**, used for the exception demo |
 
 (If you changed the e-mails in step 3.6, use the new e-mails for password login too; the password stays `MT2026036`.)

@@ -18,15 +18,16 @@ INSERT INTO departments (department_id, name, capacity) VALUES
 -- Employees
 --   Password of every seeded employee = MT2026036 (stored as a BCrypt hash)
 --
---   >>> For Google login, change these e-mails to your two real Google
---   >>> accounts (one Admin, one Normal User) BEFORE running this script,
---   >>> or later with:  UPDATE employees SET email = '...' WHERE employee_id = 1;
+--   Employees 1 and 2 are the two separate Google accounts used for the demo
+--   (Admin and Normal User). To use other Google accounts, change these e-mails
+--   BEFORE running this script, or later with:
+--     UPDATE employees SET email = '...' WHERE employee_id = 1;
 --
 --   employee 3 belongs to Accounts (not Outreach) -> login is refused (403).
 -- ---------------------------------------------------------------------
 INSERT INTO employees (employee_id, first_name, last_name, email, title, photograph_path, department, role, password) VALUES
-(1, 'System', 'Administrator', 'admin@example.com',         'ERP Administrator', NULL, 2, 'ADMIN', '$2a$10$ggj.ux1bua0yimLR./qBPeE0WCQlfpsKYMqeLqfiz/NrrjxWa7c7W'),
-(2, 'Priya',  'Nair',          'outreach.user@example.com', 'Placement Officer', NULL, 1, 'USER',  '$2a$10$ggj.ux1bua0yimLR./qBPeE0WCQlfpsKYMqeLqfiz/NrrjxWa7c7W'),
+(1, 'System', 'Administrator', 'hetulmehta20@gmail.com',    'ERP Administrator', NULL, 2, 'ADMIN', '$2a$10$ggj.ux1bua0yimLR./qBPeE0WCQlfpsKYMqeLqfiz/NrrjxWa7c7W'),
+(2, 'Hetul',  'Mehta',         'hets0017@gmail.com',        'Placement Officer', NULL, 1, 'USER',  '$2a$10$ggj.ux1bua0yimLR./qBPeE0WCQlfpsKYMqeLqfiz/NrrjxWa7c7W'),
 (3, 'Rakesh', 'Kumar',         'accounts.user@example.com', 'Accounts Officer',  NULL, 3, 'USER',  '$2a$10$ggj.ux1bua0yimLR./qBPeE0WCQlfpsKYMqeLqfiz/NrrjxWa7c7W');
 
 -- ---------------------------------------------------------------------
